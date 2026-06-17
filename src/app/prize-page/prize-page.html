@@ -1,1 +1,35 @@
-<p>prize-page works!</p>
+<div class="container">
+
+  <!-- Heading -->
+  <h1
+    [style.color]="headingColor"
+    (click)="changeColor()"
+    style="cursor:pointer"
+  >
+     Welcome to the Prize Page!
+  </h1>
+
+  <!-- Carousel -->
+  <div class="carousel">
+    <img [src]="images[currentIndex]" width="600" height="300" />
+    <br />
+    <button (click)="nextImage()">Next Image </button>
+  </div>
+
+  <hr />
+
+  <!-- Name input -->
+  <div class="form">
+    <h2>Enter your name</h2>
+
+    <input
+      type="text"
+      [value]="name"
+      (input)="name = $event.target.value"
+      placeholder="Your name"
+    />
+
+    <button (click)="submit()">Submit</button>
+  </div>
+
+</div>

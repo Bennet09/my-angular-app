@@ -1,12 +1,10 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { PrizePage } from './prize-page/prize-page';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.html',
-  styleUrl: './app.css'
+  standalone: true,
+  imports: [PrizePage],
+  template: `<app-prize-page></app-prize-page>`
 })
-export class App {
-  protected readonly title = signal('my-angular-app');
-}
+export class App {}
